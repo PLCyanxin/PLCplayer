@@ -2,7 +2,9 @@
 
 在 iPad 上整理和运行 Windows 视觉小说。原版、汉化版和附加内容可以共用一个游戏目录，各自设置封面、启动程序、语言和按键。游戏沿用原有的引擎、资源和存读档方式。
 
-**开发版 0.0.113（构建 114）**　·　iPadOS 16.0 及以上　·　横屏
+**0.1.0（构建 115）**　·　iPadOS 16.0 及以上　·　横屏
+
+**[下载 PLCplayer-0.1.0.ipa](https://github.com/PLCyanxin/PLCplayer/releases/download/v0.1.0/PLCplayer-0.1.0.ipa)**　·　[发行说明](https://github.com/PLCyanxin/PLCplayer/releases/tag/v0.1.0)
 
 [快速开始](#快速开始) · [游戏兼容表](#游戏兼容表) · [使用指南](#使用指南) · [设置速查](#设置速查) · [常见问题](#常见问题) · [致谢与许可](#致谢与许可)
 
